@@ -6,4 +6,5 @@ includes basic HTML/CSS, all written by hand, with some AI assistance for any is
 
 anything assisted with AI should be included in the commit name, just for some information.
 
-- [ ] todo: make a badge/button
+- [x] ~~todo: make a badge/button~~
+- [ ] todo: add a page that's more about me (include some photos im willing to share?)
